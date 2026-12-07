@@ -1,153 +1,431 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#eadcf7">
-  <title>Para ti, mi amor ♡</title>
+
+  <title>Para ti, mi amor ❤️</title>
   <meta name="description" content="Un pequeño detalle hecho con mucho amor para ti. Feliz primer mes, mi Yus. ❤️">
+
   <meta property="og:type" content="website">
   <meta property="og:title" content="Para ti, mi amor ❤️">
   <meta property="og:description" content="Sé que el link es un poquito difícil, pero este detalle es para ti, con todo mi amor. Feliz primer mes. ♡">
   <meta property="og:site_name" content="Para ti, mi amor">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Para ti, mi amor ❤️">
-  <meta name="twitter:description" content="Un pequeño detalle hecho con mucho amor para ti. Feliz primer mes, mi Yus. ❤️">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+
   <style>
     :root {
       --ink: #594b68;
-      --muted: #8d7b9d;
       --pink: #e8b9ce;
       --purple: #c8b5e5;
-      --paper: rgba(255,255,255,.82);
     }
-    * { box-sizing: border-box; }
+
+    * {
+      box-sizing: border-box;
+    }
+
     body {
-      margin: 0; min-height: 100vh; padding: 34px 15px;
-      display: grid; place-items: center; color: var(--ink);
+      margin: 0;
+      min-height: 100vh;
+      padding: 34px 15px;
+      display: grid;
+      place-items: center;
+      color: var(--ink);
       font-family: "DM Sans", sans-serif;
+
       background:
         radial-gradient(circle at 12% 12%, #fff5fa 0, transparent 30%),
         radial-gradient(circle at 88% 80%, #f1e9ff 0, transparent 32%),
         linear-gradient(135deg, #fbe8f0, #eee6fa 55%, #f9edf5);
+
       overflow-x: hidden;
     }
-    .glow { position: fixed; border-radius: 50%; filter: blur(2px); opacity: .45; pointer-events: none; }
-    .glow.one { width: 180px; height: 180px; background: #e8c8ef; top: 4%; right: 5%; }
-    .glow.two { width: 130px; height: 130px; background: #f4cbdc; bottom: 5%; left: 4%; }
-    .wrap { width: min(780px, 100%); position: relative; }
+
+    .glow {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(2px);
+      opacity: .45;
+      pointer-events: none;
+    }
+
+    .glow.one {
+      width: 180px;
+      height: 180px;
+      background: #e8c8ef;
+      top: 4%;
+      right: 5%;
+    }
+
+    .glow.two {
+      width: 130px;
+      height: 130px;
+      background: #f4cbdc;
+      bottom: 5%;
+      left: 4%;
+    }
+
+    .wrap {
+      width: min(780px, 100%);
+      position: relative;
+    }
+
     .card {
-      position: relative; overflow: hidden; padding: clamp(25px, 6vw, 58px);
-      border: 1px solid rgba(255,255,255,.9); border-radius: 28px;
-      background: var(--paper); backdrop-filter: blur(12px);
+      position: relative;
+      overflow: hidden;
+      padding: clamp(25px, 6vw, 58px);
+      border: 1px solid rgba(255,255,255,.9);
+      border-radius: 28px;
+      background: rgba(255,255,255,.82);
+      backdrop-filter: blur(12px);
       box-shadow: 0 24px 75px rgba(103,77,126,.16);
     }
-    .top-heart { text-align: center; font-size: 26px; color: #c28db8; margin-bottom: 9px; }
-    .eyebrow { text-align: center; text-transform: uppercase; letter-spacing: .24em; font-size: 10px; color: #9b83ad; }
+
+    .top-heart {
+      text-align: center;
+      font-size: 26px;
+      color: #c28db8;
+      margin-bottom: 9px;
+    }
+
+    .eyebrow {
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: .24em;
+      font-size: 10px;
+      color: #9b83ad;
+    }
+
     h1 {
-      margin: 13px 0 8px; text-align: center; color: #725b85;
+      margin: 13px 0 8px;
+      text-align: center;
+      color: #725b85;
       font: 500 clamp(34px, 7vw, 53px)/1.12 "Playfair Display", serif;
     }
-    .subtitle { text-align: center; color: #a17f9e; font: italic 17px "Playfair Display", serif; margin-bottom: 27px; }
+
+    .subtitle {
+      text-align: center;
+      color: #a17f9e;
+      font: italic 17px "Playfair Display", serif;
+      margin-bottom: 27px;
+    }
+
     .music {
-      display: flex; align-items: center; gap: 13px; max-width: 420px;
-      margin: 0 auto 32px; padding: 12px 15px; border-radius: 17px;
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      max-width: 420px;
+      margin: 0 auto 32px;
+      padding: 12px 15px;
+      border-radius: 17px;
       background: linear-gradient(110deg, #f9eaf1, #f0eafa);
       border: 1px solid #efdeef;
     }
+
     .play {
-      width: 43px; height: 43px; flex: 0 0 43px; border: 0; border-radius: 50%;
-      color: white; background: linear-gradient(145deg, #c58eb9, #9e8acb);
-      font-size: 16px; cursor: pointer; box-shadow: 0 5px 14px #9e8acb45;
+      width: 43px;
+      height: 43px;
+      flex: 0 0 43px;
+      border: 0;
+      border-radius: 50%;
+      color: white;
+      background: linear-gradient(145deg, #c58eb9, #9e8acb);
+      font-size: 16px;
+      cursor: pointer;
+      box-shadow: 0 5px 14px #9e8acb45;
     }
-    .music-info { flex: 1; min-width: 0; }
-    .music-info strong { display: block; font-size: 12px; color: #715b83; }
-    .music-info span { display: block; margin-top: 4px; color: #a28eaa; font-size: 11px; }
-    .note { color: #ae8fbd; font-size: 20px; }
-    .letter { font-size: 14.5px; line-height: 1.95; white-space: normal; }
-    .letter p { margin: 0 0 17px; }
-    .letter .opening { font: italic 21px "Playfair Display", serif; color: #886b99; margin-bottom: 20px; }
-    .letter .highlight { color: #946e9e; font-weight: 600; }
-    .signoff { margin-top: 29px; text-align: right; color: #a477a5; font: italic 23px "Playfair Display", serif; }
-    .footer { margin-top: 30px; text-align: center; color: #b58eae; font-size: 13px; letter-spacing: .4em; }
-    .small { text-align: center; margin-top: 14px; color: #ad9ab3; font-size: 10px; letter-spacing: .08em; }
+
+    .music-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .music-info strong {
+      display: block;
+      font-size: 12px;
+      color: #715b83;
+    }
+
+    .music-info span {
+      display: block;
+      margin-top: 4px;
+      color: #a28eaa;
+      font-size: 11px;
+    }
+
+    .note {
+      color: #ae8fbd;
+      font-size: 20px;
+    }
+
+    .letter {
+      font-size: 14.5px;
+      line-height: 1.95;
+    }
+
+    .letter p {
+      margin: 0 0 17px;
+    }
+
+    .letter .opening {
+      font: italic 21px "Playfair Display", serif;
+      color: #886b99;
+      margin-bottom: 20px;
+    }
+
+    .highlight {
+      color: #946e9e;
+      font-weight: 600;
+    }
+
+    .signoff {
+      margin-top: 29px;
+      text-align: right;
+      color: #a477a5;
+      font: italic 23px "Playfair Display", serif;
+    }
+
+    .footer {
+      margin-top: 30px;
+      text-align: center;
+      color: #b58eae;
+      font-size: 13px;
+      letter-spacing: .4em;
+    }
+
+    .small {
+      text-align: center;
+      margin-top: 14px;
+      color: #ad9ab3;
+      font-size: 10px;
+      letter-spacing: .08em;
+    }
+
     @media (max-width: 480px) {
-      body { padding: 16px 10px; }
-      .card { padding: 28px 21px; border-radius: 22px; }
-      .letter { font-size: 13.5px; line-height: 1.9; }
-      .letter .opening { font-size: 19px; }
+      body {
+        padding: 16px 10px;
+      }
+
+      .card {
+        padding: 28px 21px;
+        border-radius: 22px;
+      }
+
+      .letter {
+        font-size: 13.5px;
+        line-height: 1.9;
+      }
+
+      .letter .opening {
+        font-size: 19px;
+      }
     }
   </style>
 </head>
+
 <body>
-  <div class="glow one"></div><div class="glow two"></div>
+
+  <div class="glow one"></div>
+  <div class="glow two"></div>
+
   <main class="wrap">
+
     <article class="card">
+
       <div class="top-heart">♡</div>
-      <div class="eyebrow">Una pequeña sorpresa para ti</div>
+
+      <div class="eyebrow">
+        Una pequeña sorpresa para ti
+      </div>
+
       <h1>Feliz primer mes</h1>
-      <div class="subtitle">Mi Yus, mi amor ♡</div>
+
+      <div class="subtitle">
+        Mi Yus, mi amor ♡
+      </div>
+
+      <!-- REPRODUCTOR DE MÚSICA -->
 
       <div class="music">
-        <button class="play" id="playButton" aria-label="Reproducir música">▶</button>
+
+        <button
+          class="play"
+          id="playButton"
+          aria-label="Reproducir música"
+        >
+          ▶
+        </button>
+
         <div class="music-info">
           <strong>Una canción para este momento</strong>
-          <span>MAGIC! — Rude</span>
+          <span>Jason Mraz — I'm Yours</span>
         </div>
+
         <div class="note">♫</div>
+
       </div>
+
       <audio id="song" preload="metadata">
-        <source src="MAGIC! - Rude (Official Video).mp3" type="audio/mpeg">
+        <source
+          src="Jason Mraz - I'm Yours (Official Video) [4K Remaster].mp3"
+          type="audio/mpeg"
+        >
         Tu navegador no puede reproducir este audio.
       </audio>
 
+      <!-- CARTA -->
+
       <section class="letter">
-        <p class="opening">Hooola, mi Yus ❤️</p>
 
-        <p>Perdóname por hacerte llegar este detalle de esta manera. Sé que la distancia y el tiempo muchas veces juegan en nuestra contra y que, en esta ocasión, no podemos compartir este momento estando juntos físicamente. Sin embargo, hay algo que ninguna de esas dos cosas puede impedir: que esté enamorado de ti, que piense en ti y que te ame cada segundo del día.</p>
+        <p class="opening">
+          Hooola, mi Yus ❤️
+        </p>
 
-        <p>Ya ha pasado un mes desde que decidimos acompañarnos el uno al otro en este momento de nuestras vidas. Te dije alguna vez que me sorprende lo natural y genuino que se siente todo desde el comienzo. Me encanta que las cosas se estén dando así, sin forzar nada, simplemente siendo nosotros.</p>
+        <p>
+          Perdóname por hacerte llegar este detalle de esta manera.
+          Sé que la distancia y el tiempo muchas veces juegan en
+          nuestra contra y que, en esta ocasión, no podemos compartir
+          este momento estando juntos físicamente. Sin embargo, hay
+          algo que ninguna de esas dos cosas puede impedir: que esté
+          enamorado de ti, que piense en ti y que te ame cada segundo
+          del día.
+        </p>
 
-        <p>He pensado mucho y quiero agradecerte por tu tiempo, tu amor, tu atención y por todos los cuidados que tienes conmigo y con mis sentimientos. Sé que a veces no es fácil lidiar con mis inseguridades y con algunas cosas negativas que me dejó el pasado, pero poco a poco estás encontrando la manera de ayudarme a soltar todo eso. Por eso, y por muchas cosas más, te agradezco que me sigas eligiendo cada día.</p>
+        <p>
+          Ya ha pasado un mes desde que decidimos acompañarnos el uno
+          al otro en este momento de nuestras vidas. Te dije alguna
+          vez que me sorprende lo natural y genuino que se siente todo
+          desde el comienzo. Me encanta que las cosas se estén dando
+          así, sin forzar nada, simplemente siendo nosotros.
+        </p>
 
-        <p>Perdóname por ser difícil a veces y por ser, como tú dices, un poco <em>“seco”</em> de vez en cuando. Lo cierto es que hacía mucho tiempo que no sentía algo así. Contigo estoy aprendiendo a recibir amor y también a darlo. Cada día intento aprender cómo demostrártelo para que nunca tengas que dudar de lo que siento por ti.</p>
+        <p>
+          He pensado mucho y quiero agradecerte por tu tiempo, tu amor,
+          tu atención y por todos los cuidados que tienes conmigo y
+          con mis sentimientos. Sé que a veces no es fácil lidiar con
+          mis inseguridades y con algunas cosas negativas que me dejó
+          el pasado, pero poco a poco estás encontrando la manera de
+          ayudarme a soltar todo eso. Por eso, y por muchas cosas más,
+          te agradezco que me sigas eligiendo cada día.
+        </p>
 
-        <p>¿Que si me gustas? <span class="highlight">Mami, usted me trae loquito.</span> Tienes tantas cosas que me encantan y eres todo lo que siempre he querido. No quiero que lo dudes ni por un segundo.</p>
+        <p>
+          Perdóname por ser difícil a veces y por ser, como tú dices,
+          un poco <em>“seco”</em> de vez en cuando. Lo cierto es que
+          hacía mucho tiempo que no sentía algo así. Contigo estoy
+          aprendiendo a recibir amor y también a darlo. Cada día
+          intento aprender cómo demostrártelo para que nunca tengas
+          que dudar de lo que siento por ti.
+        </p>
 
-        <p>Sé que apenas estamos comenzando, pero ahora, cada vez que pienso en mi futuro, te imagino conmigo. Me pasa lo mismo cuando te escucho hablar y hacer planes en los que también me incluyes. Me encanta saber que te imaginas a mi lado más adelante, porque eso me da todavía más seguridad de que quiero seguir caminando de tu mano.</p>
+        <p>
+          ¿Que si me gustas?
+          <span class="highlight">
+            Mami, usted me trae loquito.
+          </span>
+          Tienes tantas cosas que me encantan y eres todo lo que
+          siempre he querido. No quiero que lo dudes ni por un segundo.
+        </p>
 
-        <p>No encuentro las palabras exactas para explicarte cuánto has llegado a significar para mí y todo lo que has despertado en mi corazón. <span class="highlight">Te amo ❤️</span>, y lo bonito es que ese sentimiento sigue creciendo cada día.</p>
+        <p>
+          Sé que apenas estamos comenzando, pero ahora, cada vez que
+          pienso en mi futuro, te imagino conmigo. Me pasa lo mismo
+          cuando te escucho hablar y hacer planes en los que también
+          me incluyes. Me encanta saber que te imaginas a mi lado más
+          adelante, porque eso me da todavía más seguridad de que
+          quiero seguir caminando de tu mano.
+        </p>
 
-        <p>Solo te pido un poquito de paciencia. Así como ahora nos morimos de ganas de estar juntos, sé que algún día podremos mirar atrás y sentir gratitud y felicidad por cada momento que compartamos, sin tener que extrañarnos desde lejos.</p>
+        <p>
+          No encuentro las palabras exactas para explicarte cuánto
+          has llegado a significar para mí y todo lo que has despertado
+          en mi corazón.
+          <span class="highlight">Te amo ❤️</span>,
+          y lo bonito es que ese sentimiento sigue creciendo cada día.
+        </p>
 
-        <p>Con este pequeño detalle quiero recordarte que, aunque hoy estemos lejos, no hay distancia que consiga sacarte de mi mente ni de mi corazón.</p>
+        <p>
+          Solo te pido un poquito de paciencia. Así como ahora nos
+          morimos de ganas de estar juntos, sé que algún día podremos
+          mirar atrás y sentir gratitud y felicidad por cada momento
+          que compartamos, sin tener que extrañarnos desde lejos.
+        </p>
 
-        <p class="highlight">Feliz primer mes, mi amor. Que este sea solo el primero de muchísimos meses y momentos bonitos juntos. ❤️</p>
+        <p>
+          Con este pequeño detalle quiero recordarte que, aunque hoy
+          estemos lejos, no hay distancia que consiga sacarte de mi
+          mente ni de mi corazón.
+        </p>
+
+        <p class="highlight">
+          Feliz primer mes, mi amor. Que este sea solo el primero de
+          muchísimos meses y momentos bonitos juntos. ❤️
+        </p>
+
       </section>
 
-      <div class="signoff">Con todo mi amor ♡</div>
-      <div class="footer">♡ &nbsp; ♡ &nbsp; ♡</div>
-      <div class="small">UN MES DE NOSOTROS · Y MUCHOS MÁS POR VENIR</div>
+      <div class="signoff">
+        Con todo mi amor ♡
+      </div>
+
+      <div class="footer">
+        ♡ &nbsp; ♡ &nbsp; ♡
+      </div>
+
+      <div class="small">
+        UN MES DE NOSOTROS · Y MUCHOS MÁS POR VENIR
+      </div>
+
     </article>
+
   </main>
+
+  <!-- CONTROL DE LA MÚSICA -->
+
   <script>
+
     const song = document.getElementById('song');
     const button = document.getElementById('playButton');
+
     button.addEventListener('click', async () => {
+
       if (song.paused) {
-        try { await song.play(); button.textContent = 'Ⅱ'; }
-        catch (e) { button.textContent = '▶'; }
+
+        try {
+          await song.play();
+          button.textContent = 'Ⅱ';
+        } catch (error) {
+          button.textContent = '▶';
+          alert('No se pudo reproducir la música. Verifica que el archivo MP3 esté en la misma carpeta que index.html.');
+        }
+
       } else {
+
         song.pause();
         button.textContent = '▶';
+
       }
+
     });
-    song.addEventListener('play', () => button.textContent = 'Ⅱ');
-    song.addEventListener('pause', () => button.textContent = '▶');
-    song.addEventListener('ended', () => button.textContent = '▶');
+
+    song.addEventListener('play', () => {
+      button.textContent = 'Ⅱ';
+    });
+
+    song.addEventListener('pause', () => {
+      button.textContent = '▶';
+    });
+
+    song.addEventListener('ended', () => {
+      button.textContent = '▶';
+    });
+
   </script>
+
 </body>
 </html>
